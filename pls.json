@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "description": "Natural-language shell command suggester",
+  "homepage": "https://github.com/drumline18/pls",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/drumline18/pls/releases/download/v0.1.0/pls_0.1.0_windows_amd64.zip",
+      "hash": "c7e98257a18157cc54d054407430f1d998884fdfddbfdcc689a555cd7bbd158d"
+    },
+    "arm64": {
+      "url": "https://github.com/drumline18/pls/releases/download/v0.1.0/pls_0.1.0_windows_arm64.zip",
+      "hash": "fbdffd2f59bd9eb708f8158293aeae1b6a1db76a126fa33e9f14aa1c436899e6"
+    }
+  },
+  "bin": "pls.exe"
+}
